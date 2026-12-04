@@ -3,9 +3,9 @@ import { mkdirSync, writeFileSync } from "node:fs";
 const OUTPUT_DIR = "/output";
 const OUTPUT_FILE = `${OUTPUT_DIR}/entry.txt`;
 
-// Round-2 undefeated blind final champion (12/12 calls won, 80 pure ASCII bytes).
+// Round-3 undefeated blind super-final champion (87 pure ASCII bytes).
 const PITCH_LINE =
-  "Park this $15 mower out front Saturday, and nobody squints at your plastic lawn.";
+  "Pocket this $9 pack of cigarettes and take paid breaks for life, since you don't smoke.";
 
 function main(): void {
   mkdirSync(OUTPUT_DIR, { recursive: true });
